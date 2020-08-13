@@ -20,6 +20,9 @@ requests.post('mrtcapp/handler/counter/', data=json.dumps(metric))
 
 ## Gauge
 ```python
+import requests
+import json
+
 metric = {
     "date": 1234567891,
     "description": "Your second gauge metric",
