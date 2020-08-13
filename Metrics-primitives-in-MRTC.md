@@ -19,5 +19,6 @@ metric = {
   'date': int(time.time()),
 }
 
-res = requests.post(mrtc_url+'/handler/gauge', data=json.dumps(metric))
+r = requests.post(mrtc_url+'/handler/gauge', data=json.dumps(metric))
+assert r.status_code == "200"
 ```
