@@ -12,7 +12,22 @@ metric = {
         "label2": "dsds"
     },
     "name": "supermetric",
-    "type": "counter",
+    "value": 283.5
+}
+
+requests.post('mrtcapp/handler/counter/', data=json.dumps(metric))
+```
+
+## Gauge
+```
+metric = {
+    "date": 1234567891,
+    "description": "Your second gauge metric",
+    "labels": {
+        "label1": "232",
+        "label2": "dsds"
+    },
+    "name": "mymetric",
     "value": 283.5
 }
 
